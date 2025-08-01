@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "academic-research-agents": {
+      "command": "python",
+      "args": ["-m", "academic_research_agents.mcp_server", "--port", "8080"],
+      "env": {
+        "PYTHONPATH": "/Users/zino/Desktop/OpenAI/academic-research-agents",
+        "ACADEMIC_AGENTS_LOG_LEVEL": "INFO"
+      }
+    },
+    "scholarai_api": {
+      "command": "npx",
+      "args": ["-y", "scholarai-mcp", "--client=claude", "--tools=all"],
+      "env": {
+        "SCHOLARAI_API_KEY": "yuGFXUfV12soega1O3QGjGur86r2IqgYOmOcj9HfR7Vo1kCnE300z13V7SE6pgSw"
+      }
+    }
+  }
+}
